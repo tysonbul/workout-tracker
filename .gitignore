@@ -1,3 +1,7 @@
+# Custom
+/example_project
+/.claude
+
 # Logs
 logs
 *.log
